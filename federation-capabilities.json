@@ -1,0 +1,58 @@
+{
+  "schema_version": "public-integrity.federation-capabilities.v1",
+  "repository": "Footloose9/hermes-paperclip-adapter",
+  "default_branch": "main",
+  "role": "owned Hermes/Paperclip interoperability dogfood adapter",
+  "side_effect_policy": "manual-opt-in",
+  "surfaces": [
+    {
+      "kind": "source",
+      "path": "src",
+      "visibility": "public"
+    },
+    {
+      "kind": "configuration",
+      "path": "tsconfig.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "tests",
+      "path": "package.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "documentation",
+      "path": "README.md",
+      "visibility": "public"
+    },
+    {
+      "kind": "package",
+      "path": "package.json",
+      "visibility": "public"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "hermes-paperclip-adapter-build",
+      "kind": "native-ci",
+      "path": "package.json",
+      "command": "npm run build",
+      "runtime": "node20+npm",
+      "side_effects": "local-output-only"
+    },
+    {
+      "id": "hermes-paperclip-adapter-typecheck",
+      "kind": "native-ci",
+      "path": "package.json",
+      "command": "npm run typecheck",
+      "runtime": "node20+npm",
+      "side_effects": "local-output-only"
+    }
+  ],
+  "dogfood": {
+    "mode": "contract-first",
+    "fixture_policy": "central-synthetic-fixtures",
+    "consumer_selection": "central-federation-manifest",
+    "promotion": "never-implicit"
+  }
+}
