@@ -1,0 +1,72 @@
+{
+  "schema_version": "agent-conformance-lab.repository-conformance-profile.v1",
+  "repository": {
+    "full_name": "Footloose9/hermes-paperclip-adapter",
+    "default_branch": "main",
+    "visibility": "public",
+    "role": "owned Hermes/Paperclip interoperability dogfood adapter",
+    "publication_status": "adapter-ready",
+    "canonicality": "derived"
+  },
+  "lineage": {
+    "kind": "fork",
+    "upstream_refs": [
+      "https://github.com/NousResearch/hermes-paperclip-adapter"
+    ],
+    "local_changes_summary": "Owned public federation declaration added for exact-head contract validation; no promotion authority is implied.",
+    "reviewed_commit": "c1ad10b47f1c6f062bac6d88620466da8c664b73"
+  },
+  "license": {
+    "spdx_expression": null,
+    "license_file": null,
+    "reuse_status": "unknown",
+    "notes": "License qualification remains a separate repository-governance task."
+  },
+  "boundary": {
+    "public_artifacts": [
+      "source declarations",
+      "synthetic fixtures",
+      "scoped reports"
+    ],
+    "excluded_material": [
+      "credentials",
+      "private prompts",
+      "private conversations",
+      "wallet material",
+      "unrestricted endpoints",
+      "private raw traces"
+    ],
+    "private_dependency": false,
+    "side_effect_policy": "manual-opt-in"
+  },
+  "interfaces": [
+    {
+      "name": "owned Hermes/Paperclip interoperability dogfood adapter",
+      "kind": "library",
+      "version_or_revision": "repository-defined",
+      "evidence_status": "observed",
+      "notes": "This is a declaration of an owned public surface, not a certification."
+    }
+  ],
+  "evidence": {
+    "classes": [
+      "observed",
+      "proposed"
+    ],
+    "test_commands": [
+      "git diff --check"
+    ],
+    "last_reviewed_commit": "c1ad10b47f1c6f062bac6d88620466da8c664b73",
+    "limitations": [
+      "The profile records declaration integrity only.",
+      "Capability commands remain contract-only until separately qualified."
+    ]
+  },
+  "governance": {
+    "security_policy": null,
+    "contributing": null,
+    "citation": null,
+    "codeowners": null,
+    "integrity_review": "not-reviewed"
+  }
+}
