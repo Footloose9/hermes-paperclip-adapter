@@ -1,0 +1,78 @@
+{
+  "schema_version": "agent-conformance-lab.repository-conformance-profile.v1",
+  "repository": {
+    "full_name": "Footloose9/hermes-paperclip-adapter",
+    "default_branch": "main",
+    "visibility": "public",
+    "role": "owned Hermes/Paperclip interoperability dogfood adapter",
+    "publication_status": "proposed",
+    "canonicality": "public-research"
+  },
+  "lineage": {
+    "kind": "original",
+    "upstream_refs": [],
+    "local_changes_summary": "Federation contract metadata only; domain behavior and runtime code are unchanged. Upstream identity is not asserted by this profile.",
+    "reviewed_commit": "c1ad10b47f1c6f062bac6d88620466da8c664b73"
+  },
+  "license": {
+    "spdx_expression": null,
+    "license_file": "LICENSE",
+    "reuse_status": "declared-unverified",
+    "notes": "The root LICENSE path was observed. This profile intentionally does not assert a specific SPDX expression without a repository-specific license review."
+  },
+  "boundary": {
+    "public_artifacts": [
+      "source code",
+      "public documentation",
+      "sanitized fixtures and reports where declared",
+      "public governance declarations"
+    ],
+    "excluded_material": [
+      "credentials",
+      "private prompts",
+      "private conversations",
+      "wallet material",
+      "unrestricted endpoints",
+      "unreviewed raw traces"
+    ],
+    "private_dependency": false,
+    "side_effect_policy": "manual-opt-in"
+  },
+  "interfaces": [
+    {
+      "name": "Hermes/Paperclip TypeScript adapter",
+      "kind": "library",
+      "version_or_revision": "repository-defined",
+      "evidence_status": "observed",
+      "notes": "Root package.json declares build, typecheck, and lint scripts; no runtime or deployment claim is made here."
+    }
+  ],
+  "evidence": {
+    "classes": [
+      "observed",
+      "reproduced",
+      "derived",
+      "proposed",
+      "unknown"
+    ],
+    "test_commands": [
+      "npm ci",
+      "npm run build",
+      "npm run typecheck",
+      "npm run lint"
+    ],
+    "last_reviewed_commit": "c1ad10b47f1c6f062bac6d88620466da8c664b73",
+    "limitations": [
+      "This is a repository declaration, not external certification.",
+      "Declared commands are contract metadata; this federation contract does not execute them.",
+      "Capabilities remain bounded by the repository revision and declared paths."
+    ]
+  },
+  "governance": {
+    "security_policy": null,
+    "contributing": null,
+    "citation": null,
+    "codeowners": null,
+    "integrity_review": "not-reviewed"
+  }
+}
