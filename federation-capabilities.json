@@ -1,0 +1,40 @@
+{
+  "schema_version": "public-integrity.federation-capabilities.v1",
+  "repository": "Footloose9/hermes-paperclip-adapter",
+  "default_branch": "main",
+  "role": "owned Hermes/Paperclip interoperability dogfood adapter",
+  "side_effect_policy": "manual-opt-in",
+  "surfaces": [
+    {
+      "kind": "source",
+      "path": "src",
+      "visibility": "public"
+    },
+    {
+      "kind": "package",
+      "path": "package.json",
+      "visibility": "public"
+    },
+    {
+      "kind": "workflows",
+      "path": ".github",
+      "visibility": "public"
+    }
+  ],
+  "capabilities": [
+    {
+      "id": "paperclip-adapter-package",
+      "kind": "native-ci",
+      "path": "package.json",
+      "command": "npm test",
+      "runtime": "node/npm",
+      "side_effects": "local-output-only"
+    }
+  ],
+  "dogfood": {
+    "mode": "contract-first",
+    "fixture_policy": "central-synthetic-fixtures",
+    "consumer_selection": "central-federation-manifest",
+    "promotion": "never-implicit"
+  }
+}
